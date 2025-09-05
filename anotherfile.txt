@@ -1,1 +1,1 @@
-This is another text file.
+This is a sample text file for feature-11 branch.
